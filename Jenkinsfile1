@@ -19,7 +19,7 @@ pipeline {
 
                 git branch: 'main',
                     url: 'https://github.com/Mythria28/maven-project.git',
-                    credentialsId: 'slack-bot-token'
+                    credentialsId: 'github-token'
 
                 echo 'Source code downloaded successfully'
             }
