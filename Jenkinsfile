@@ -13,7 +13,7 @@ pipeline {
             steps {
                 git branch: 'main',
                     url: 'https://github.com/Mythria28/maven-project.git',
-                    credentialsId: 'github-token'
+                    credentialsId: 'github-token4'
 
                 echo 'Source code downloaded successfully'
             }
